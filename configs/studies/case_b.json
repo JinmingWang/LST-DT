@@ -1,0 +1,139 @@
+{
+  "asset_dir": "data/processed/xian_case_b",
+  "execution": {
+    "python": "/usr/bin/python3",
+    "worker_timeout": 1800,
+    "workers": 8
+  },
+  "forecast": {
+    "history_periods": 1,
+    "samples": 8,
+    "seed": 10032026
+  },
+  "name": "case_b_spatial_shift",
+  "planning": {
+    "actions": [
+      {
+        "affected_edges": [],
+        "construction_periods": 0,
+        "cost": 1,
+        "from": [
+          "original"
+        ],
+        "id": "coordinate",
+        "speed_factor": 1,
+        "to": "coordinated"
+      },
+      {
+        "affected_edges": [
+          "-212724759",
+          "-245404521#1",
+          "-245404521#2",
+          "-258738963#0",
+          "-258738963#1",
+          "162540373#0",
+          "162540373#1",
+          "212724759",
+          "245404521#1",
+          "245404521#2",
+          "258738962#0",
+          "258738962#1",
+          "258738963#0",
+          "258738963#1",
+          "30525582#0",
+          "30525582#1",
+          "988821756#0",
+          "988821756#1"
+        ],
+        "construction_periods": 1,
+        "cost": 45,
+        "from": [
+          "original",
+          "coordinated"
+        ],
+        "id": "rebuild",
+        "speed_factor": 0.5,
+        "to": "refined"
+      }
+    ],
+    "budget": 46,
+    "initial_state": "original",
+    "reviews": [
+      1,
+      3
+    ]
+  },
+  "profiles": {
+    "central": {
+      "rate_multiplier": 1,
+      "weights": "weights_central.json"
+    },
+    "moderate": {
+      "rate_multiplier": 1,
+      "weights": "weights_moderate.json"
+    },
+    "stable": {
+      "rate_multiplier": 1,
+      "weights": "weights_ns.json"
+    },
+    "strong": {
+      "rate_multiplier": 1,
+      "weights": "weights_strong.json"
+    }
+  },
+  "short_term": {
+    "branch_timeout": 180,
+    "history_seconds": 900,
+    "horizon": 300,
+    "interval": 300,
+    "max_green": 45,
+    "min_green": 10,
+    "od_prior_strength": 30,
+    "prior_seconds": 300,
+    "seed": 10035001,
+    "use_actuated": true
+  },
+  "simulation": {
+    "departure_end": 3600,
+    "end": 5400,
+    "step_length": 0.2,
+    "trace_interval": 30
+  },
+  "status": "ready",
+  "version": 1,
+  "worlds": [
+    {
+      "name": "w1_moderate",
+      "periods": [
+        "stable",
+        "moderate",
+        "moderate",
+        "moderate"
+      ],
+      "rate": 1200,
+      "seed": 10451001
+    },
+    {
+      "name": "w2_central",
+      "periods": [
+        "stable",
+        "central",
+        "central",
+        "central"
+      ],
+      "rate": 1200,
+      "seed": 10451002
+    },
+    {
+      "name": "w3_strong",
+      "periods": [
+        "stable",
+        "strong",
+        "strong",
+        "strong"
+      ],
+      "rate": 1200,
+      "seed": 10451003
+    }
+  ]
+}

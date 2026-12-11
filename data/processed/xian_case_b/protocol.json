@@ -1,0 +1,22 @@
+{
+  "annual_periods": 250,
+  "departure_end": 3600,
+  "end": 5400,
+  "forecast_effort": 8,
+  "forecast_seed": 928031,
+  "initial_state": "Each independent peak-period experiment starts empty. Unfinished requests remain counted; no claim of consecutive-day carryover or live topology migration.",
+  "od_prior_strength": 236.0,
+  "projects": {},
+  "sample_seconds": 10,
+  "scope": "Case B: persistent geographic redistribution of fixed nominal total demand; static geometry and driver parameters change only through approved planning actions.",
+  "step_length": 0.2,
+  "vehicle": {
+    "jmTimegapMinor": 3.0,
+    "maxSpeed": 11.11,
+    "sigma": 0.3,
+    "speedDev": 0.1,
+    "speedFactor": 1.0,
+    "tau": 2.0,
+    "vClass": "passenger"
+  }
+}

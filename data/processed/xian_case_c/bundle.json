@@ -1,0 +1,24 @@
+{
+  "history": [
+    "periods/observed_1.json",
+    "periods/observed_2.json"
+  ],
+  "networks": {
+    "basic": {
+      "folder": "networks/basic",
+      "geometry_id": "basic"
+    }
+  },
+  "provenance": {
+    "corridor_edges": [
+      "30525582#0",
+      "30525582#1",
+      "988821756#0",
+      "988821756#1"
+    ],
+    "design": "Existing frontage roads, 30 km/h corridor limit, existing fixed/actuated signals, common speed-advice interface.",
+    "no_optimized_construction": true,
+    "source": "data/processed/xian_case_b",
+    "source_network_sha256": "cd07837b73be640420a99dad7d1ab67c9a493f57734133cfe623c8c5d3bc8c81"
+  }
+}

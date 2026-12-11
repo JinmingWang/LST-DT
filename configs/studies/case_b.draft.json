@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "name": "case_b_draft",
+  "status": "draft",
+  "asset_dir": "data/processed/xian_case_study",
+  "simulation": {
+    "end": 5400,
+    "departure_end": 3600,
+    "step_length": 0.2,
+    "trace_interval": 30
+  },
+  "short_term": {
+    "interval": 300,
+    "horizon": 300,
+    "history_seconds": 900,
+    "prior_seconds": 300,
+    "od_prior_strength": 30,
+    "min_green": 10,
+    "max_green": 45,
+    "seed": 10035001,
+    "branch_timeout": 180,
+    "use_actuated": true
+  },
+  "forecast": {
+    "samples": 8,
+    "seed": 10032026,
+    "history_periods": 1
+  },
+  "planning": {
+    "initial_state": "original",
+    "reviews": [
+      1,
+      3
+    ],
+    "budget": 46,
+    "actions": [
+      {
+        "id": "coordinate",
+        "from": [
+          "original"
+        ],
+        "to": "coordinated",
+        "cost": 1,
+        "construction_periods": 0,
+        "affected_edges": [],
+        "speed_factor": 1
+      },
+      {
+        "id": "rebuild",
+        "from": [
+          "original",
+          "coordinated"
+        ],
+        "to": "refined",
+        "cost": 45,
+        "construction_periods": 1,
+        "affected_edges": [
+          "-212724759",
+          "-245404521#1",
+          "-245404521#2",
+          "-258738963#0",
+          "-258738963#1",
+          "162540373#0",
+          "162540373#1",
+          "212724759",
+          "245404521#1",
+          "245404521#2",
+          "258738962#0",
+          "258738962#1",
+          "258738963#0",
+          "258738963#1",
+          "30525582#0",
+          "30525582#1",
+          "988821756#0",
+          "988821756#1"
+        ],
+        "speed_factor": 0.5
+      }
+    ]
+  },
+  "profiles": {
+    "stable": {
+      "weights": "weights_ns.json",
+      "rate_multiplier": 1
+    },
+    "shifted": {
+      "weights": "weights_ew.json",
+      "rate_multiplier": 1
+    }
+  },
+  "worlds": [
+    {
+      "name": "w1",
+      "seed": 10041000,
+      "rate": 1200,
+      "periods": [
+        "stable",
+        "shifted",
+        "shifted",
+        "shifted"
+      ]
+    },
+    {
+      "name": "w2",
+      "seed": 10041001,
+      "rate": 1200,
+      "periods": [
+        "stable",
+        "shifted",
+        "shifted",
+        "shifted"
+      ]
+    },
+    {
+      "name": "w3",
+      "seed": 10041002,
+      "rate": 1200,
+      "periods": [
+        "stable",
+        "shifted",
+        "shifted",
+        "shifted"
+      ]
+    }
+  ],
+  "execution": {
+    "workers": 4,
+    "worker_timeout": 1800,
+    "python": "/usr/bin/python3"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "asset_dir": "data/processed/xian_case_c",
+  "execution": {
+    "python": "/usr/bin/python3",
+    "worker_timeout": 1800,
+    "workers": 4
+  },
+  "forecast": {
+    "history_periods": 1,
+    "samples": 8,
+    "seed": 10056004
+  },
+  "name": "case_c",
+  "objective": {
+    "burden_allowance_seconds": 5,
+    "burden_tolerance": 0.1,
+    "kind": "carbon",
+    "unfinished_allowance": 1
+  },
+  "planning": {
+    "actions": [],
+    "baseline_design": {
+      "description": "Common basic frontage-road low-carbon corridor; 30 km/h and existing signals. Speed-advice interfaces available equally.",
+      "shared_sunk_cost": 10
+    },
+    "budget": 46,
+    "initial_state": "basic",
+    "mode": "llm_review",
+    "reviews": [
+      1,
+      3
+    ]
+  },
+  "profiles": {
+    "stable": {
+      "rate_multiplier": 1,
+      "weights": "weights_ew.json"
+    }
+  },
+  "short_term": {
+    "branch_timeout": 180,
+    "history_seconds": 900,
+    "horizon": 300,
+    "interval": 300,
+    "max_green": 45,
+    "min_green": 10,
+    "od_prior_strength": 30,
+    "prior_seconds": 300,
+    "seed": 10035001,
+    "speed_advice": {
+      "arrival_buffer": 3,
+      "compliance": 0.8,
+      "cruise_speed": 7.0,
+      "edges": [
+        "30525582#0",
+        "30525582#1",
+        "988821756#0",
+        "988821756#1"
+      ],
+      "min_speed": 3.0,
+      "seed": 10056003,
+      "stop_buffer": 10
+    },
+    "use_actuated": true
+  },
+  "simulation": {
+    "departure_end": 600,
+    "end": 900,
+    "step_length": 0.2,
+    "trace_interval": 30
+  },
+  "status": "draft",
+  "version": 1,
+  "worlds": [
+    {
+      "name": "pilot_design_pending",
+      "periods": [
+        "stable",
+        "stable",
+        "stable"
+      ],
+      "rate": 600,
+      "seed": 10057001
+    }
+  ]
+}

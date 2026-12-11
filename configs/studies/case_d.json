@@ -1,0 +1,152 @@
+{
+  "asset_dir": "data/processed/xian_case_d",
+  "construction": {
+    "closed_edges": [
+      "258738682#5"
+    ],
+    "model": {
+      "base_rate_per_hour": 2.2,
+      "clearance_seconds": 60,
+      "cycle_seconds": 3600,
+      "night_productivity": 0.8,
+      "night_windows": [
+        [
+          1500,
+          3000
+        ]
+      ],
+      "setup_seconds": 60,
+      "total_work": 1,
+      "permitted_windows": [
+        [
+          300,
+          1200
+        ],
+        [
+          1800,
+          2700
+        ]
+      ],
+      "fixed_crews": 1,
+      "max_window_seconds": 900
+    },
+    "normal_plan": {
+      "crews": 1,
+      "windows": [
+        [
+          300,
+          1200,
+          false
+        ]
+      ]
+    },
+    "mode": "scheduling"
+  },
+  "execution": {
+    "python": "/usr/bin/python3",
+    "worker_timeout": 1800,
+    "workers": 4
+  },
+  "forecast": {
+    "history_periods": 1,
+    "samples": 4,
+    "seed": 10103001
+  },
+  "name": "case_d_scheduling",
+  "objective": {
+    "kind": "traffic"
+  },
+  "planning": {
+    "actions": [],
+    "initial_state": "original",
+    "mode": "llm_review",
+    "reviews": [
+      1,
+      2
+    ]
+  },
+  "profiles": {
+    "day_peak": {
+      "rate_multiplier": 1,
+      "shape": "day_peak_shape.json",
+      "weights": "weights.json"
+    },
+    "moderate": {
+      "rate_multiplier": 1,
+      "shape": "moderate_shape.json",
+      "weights": "weights.json"
+    },
+    "night_active": {
+      "rate_multiplier": 1,
+      "shape": "night_active_shape.json",
+      "weights": "weights.json"
+    }
+  },
+  "short_term": {
+    "branch_timeout": 180,
+    "history_seconds": 900,
+    "horizon": 150,
+    "interval": 300,
+    "max_green": 45,
+    "min_green": 10,
+    "od_prior_strength": 30,
+    "prior_seconds": 300,
+    "seed": 10035001,
+    "use_actuated": true
+  },
+  "simulation": {
+    "departure_end": 3000,
+    "end": 3600,
+    "step_length": 1,
+    "trace_interval": 30
+  },
+  "status": "ready",
+  "version": 1,
+  "worlds": [
+    {
+      "history": [
+        "periods/moderate_history_1.json",
+        "periods/moderate_history_2.json"
+      ],
+      "name": "moderate",
+      "periods": [
+        "moderate",
+        "moderate",
+        "moderate",
+        "moderate"
+      ],
+      "rate": 300,
+      "seed": 10112000
+    },
+    {
+      "history": [
+        "periods/day_peak_history_1.json",
+        "periods/day_peak_history_2.json"
+      ],
+      "name": "day_peak",
+      "periods": [
+        "day_peak",
+        "day_peak",
+        "day_peak",
+        "day_peak"
+      ],
+      "rate": 450,
+      "seed": 10112001
+    },
+    {
+      "history": [
+        "periods/night_active_history_1.json",
+        "periods/night_active_history_2.json"
+      ],
+      "name": "night_active",
+      "periods": [
+        "night_active",
+        "night_active",
+        "night_active",
+        "night_active"
+      ],
+      "rate": 600,
+      "seed": 10112002
+    }
+  ]
+}

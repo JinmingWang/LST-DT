@@ -1,0 +1,17 @@
+{
+  "history": [
+    "periods/moderate_history_1.json",
+    "periods/moderate_history_2.json"
+  ],
+  "networks": {
+    "original": {
+      "folder": "networks/original",
+      "geometry_id": "original"
+    }
+  },
+  "provenance": {
+    "network_sha256": "cd07837b73be640420a99dad7d1ab67c9a493f57734133cfe623c8c5d3bc8c81",
+    "scope": "Original geometry shared by all arms. Same maintenance outcome; only resource/work calendar changes.",
+    "source": "data/processed/xian_case_b"
+  }
+}

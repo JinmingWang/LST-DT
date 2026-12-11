@@ -1,0 +1,38 @@
+{
+  "networks": {
+    "original": {
+      "folder": "networks/original",
+      "geometry_id": "original"
+    },
+    "coordinated": {
+      "folder": "networks/coordinated",
+      "geometry_id": "original"
+    },
+    "refined": {
+      "folder": "networks/refined",
+      "geometry_id": "refined"
+    }
+  },
+  "history": [
+    "periods/observed_1.json",
+    "periods/observed_2.json"
+  ],
+  "provenance": {
+    "archive": ".archive/case_a_five_arm_v3_20261003.tar.gz",
+    "archive_sha256": "b262eb4a75de82ac6743d191ba626c74af49e6ded39276bdf051917beb8f8031",
+    "network_members": {
+      "networks/original/fixed.net.xml": "study/networks/original/fixed.net.xml",
+      "networks/original/adaptive.net.xml": "study/networks/original/adaptive.net.xml",
+      "networks/original/routes.json": "study/networks/original/routes.json",
+      "networks/original/types.rou.xml": "study/networks/original/types.rou.xml",
+      "networks/coordinated/fixed.net.xml": "study/networks/coordinated/fixed.net.xml",
+      "networks/coordinated/adaptive.net.xml": "study/networks/coordinated/adaptive.net.xml",
+      "networks/coordinated/routes.json": "study/networks/coordinated/routes.json",
+      "networks/coordinated/types.rou.xml": "study/networks/coordinated/types.rou.xml",
+      "networks/refined/fixed.net.xml": "study/networks/refined/fixed.net.xml",
+      "networks/refined/adaptive.net.xml": "study/networks/refined/adaptive.net.xml",
+      "networks/refined/routes.json": "study/networks/refined/routes.json",
+      "networks/refined/types.rou.xml": "study/networks/refined/types.rou.xml"
+    }
+  }
+}

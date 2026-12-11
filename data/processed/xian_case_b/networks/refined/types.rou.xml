@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes><vType id="car" vClass="passenger" sigma="0.3" speedFactor="1.0" speedDev="0.1" maxSpeed="11.11" tau="2.0" jmTimegapMinor="3.0" /></routes>
